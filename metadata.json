@@ -1,0 +1,6 @@
+{
+  "name": "EDUVIO AI ACADEMY",
+  "description": "LEARN SMART. GROW BIG. Interactive AI-powered tuition platform with TIKO AI Teacher in Malayalam and English.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

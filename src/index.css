@@ -1,0 +1,139 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: 'DM Sans', 'Noto Sans Malayalam', -apple-system, BlinkMacSystemFont, sans-serif;
+    background-color: #f8fafc;
+    color: #0f172a;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: 'Plus Jakarta Sans', 'Noto Sans Malayalam', -apple-system, BlinkMacSystemFont, sans-serif;
+  }
+
+  .font-mono-num {
+    font-family: 'JetBrains Mono', monospace;
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+@keyframes tiko-walk-cycle {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  25% {
+    transform: translateY(-4px);
+  }
+  50% {
+    transform: translateY(0px);
+  }
+  75% {
+    transform: translateY(-4px);
+  }
+}
+
+@keyframes tiko-leg-left {
+  0%, 100% {
+    transform: rotate(-10deg);
+  }
+  50% {
+    transform: rotate(12deg);
+  }
+}
+
+@keyframes tiko-leg-right {
+  0%, 100% {
+    transform: rotate(12deg);
+  }
+  50% {
+    transform: rotate(-10deg);
+  }
+}
+
+@keyframes tiko-hand-explain {
+  0%, 100% {
+    transform: rotate(0deg);
+  }
+  50% {
+    transform: rotate(-16deg);
+  }
+}
+
+@keyframes tiko-hand-point {
+  0%, 100% {
+    transform: rotate(-42deg);
+  }
+  50% {
+    transform: rotate(-52deg);
+  }
+}
+
+@keyframes tiko-hand-write {
+  0%, 100% {
+    transform: rotate(0deg) translate(0px, 0px);
+  }
+  33% {
+    transform: rotate(-8deg) translate(3px, -3px);
+  }
+  66% {
+    transform: rotate(5deg) translate(5px, 2px);
+  }
+}
+
+@keyframes tiko-mouth-talk {
+  0%, 100% {
+    transform: scaleY(0.35);
+  }
+  35% {
+    transform: scaleY(1.0);
+  }
+  70% {
+    transform: scaleY(0.65);
+  }
+}
+
+.tiko-walking {
+  animation: tiko-walk-cycle 0.75s ease-in-out infinite;
+}
+
+.tiko-leg-l {
+  transform-origin: 86px 190px;
+  animation: tiko-leg-left 0.75s ease-in-out infinite;
+}
+
+.tiko-leg-r {
+  transform-origin: 114px 190px;
+  animation: tiko-leg-right 0.75s ease-in-out infinite;
+}
+
+.tiko-arm-explain {
+  transform-origin: 132px 128px;
+  animation: tiko-hand-explain 1.1s ease-in-out infinite;
+}
+
+.tiko-arm-write {
+  transform-origin: 132px 128px;
+  animation: tiko-hand-write 1.25s ease-in-out infinite;
+}
+
+.tiko-arm-point {
+  transform-origin: 68px 128px;
+  animation: tiko-hand-point 1.4s ease-in-out infinite;
+}
+
+.tiko-talking-mouth {
+  transform-origin: 100px 84px;
+  animation: tiko-mouth-talk 0.28s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tiko-walking,
+  .tiko-leg-l,
+  .tiko-leg-r,
+  .tiko-arm-explain,
+  .tiko-arm-write,
+  .tiko-arm-point,
+  .tiko-talking-mouth {
+    animation: none;
+  }
+}
